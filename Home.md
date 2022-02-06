@@ -1,4 +1,4 @@
-![asd](https://www.spigotmc.org/attachments/2021-09-03_22-09-28-png.649189/)
+
 # ✌️ Welcome to the Wardrobe wiki! 
 ***
 ## 📜 Navigation
