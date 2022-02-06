@@ -1,4 +1,3 @@
-![Wardrobe plugin](https://github.com/LucFrsever3/Image/blob/main/2021-09-03_22.09.28.png?raw=true)
 # ✌️ Welcome to the Wardrobe wiki! 
 ***
 ## 📜 Navigation
