@@ -1,3 +1,4 @@
+![](https://i.imgur.com/uwWaGTu.png)
 # ✌️ Welcome to the Wardrobe wiki! 
 ***
 ## 📜 Navigation
