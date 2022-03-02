@@ -2,7 +2,7 @@
 # 📜 Wiki Navigation
 ***
 # [🌟 General Info](https://github.com/LucFr3/Wardrobe/wiki)
-# 💫 Commands
+# 💫 Commands & Permission
 * [⭕ Reload (`/wadrobe reload`)]()
 * [🎌 Open (`/wadrobe open`)]()
 * [✔️ Check (`/wadrobe check`)]()
