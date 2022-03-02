@@ -1,7 +1,7 @@
 
 # 📜 Wiki Navigation
 ***
-# 🌟 General Info
+# [🌟 General Info](https://github.com/LucFr3/Wardrobe/wiki)
 # 💫 Commands
 # 📖 Configuration
 * [🔧 Config (config.yml)](https://github.com/LucFr3/Wardrobe/wiki/Documentation-config.yml)
