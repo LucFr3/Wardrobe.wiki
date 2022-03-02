@@ -5,7 +5,7 @@
 # 💫 Commands
 # 📖 Configuration
 * [🔧 Config (config.yml)](https://github.com/LucFr3/Wardrobe/wiki/Documentation-config.yml)
-* [💬 Messages (lang.yml)]()
+* [💬 Messages (lang.yml)](https://github.com/LucFr3/Wardrobe/wiki/Documentation-lang.yml)
 # 🧩 Integrations
 # 👩‍💻 For Developers
 # 📃 Other Info
